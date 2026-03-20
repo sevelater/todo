@@ -24,3 +24,13 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.btn-press {
+  @apply transition-all duration-150 ease-in-out shadow-md;
+  cursor: pointer;
+}
+
+.btn-press:active {
+  @apply scale-95 translate-y-[2px] shadow-inner;
+  cursor: pointer;
+}
